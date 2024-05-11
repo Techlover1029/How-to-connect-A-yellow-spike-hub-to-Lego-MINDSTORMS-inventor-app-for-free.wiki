@@ -9,9 +9,10 @@ Welcome to the How-to-connect-A-yellow-spike-hub-to-Lego-MINDSTORMS-inventor-app
 # 2) connect to the lego MINDSTORMS inventor app and set up
    1) open up the lego MINDSTORMS inventor app
    2) connect to the hub
-# 3) set-up the hub in the app
-   1) follow the apps directions to set the hub & old motors(blue not grey) up or continue with the rest of the instructions
-   2) slide right and click get started and follow the app to get started
 
+# 3) set-up the hub in the app
+   1) slide right and click get started and follow the app to get started
+   2) follow the apps directions to set the hub & old motors(blue not grey) up or continue with the rest of the instructions
+   
 
 DONE!!
